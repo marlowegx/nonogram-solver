@@ -1,0 +1,16 @@
+NOTICE — nonogram solver entry (marlowe-2)
+
+This solver (main.ts) is original work, written during the competition
+window from a prose theory dossier and from reading the competition
+kit's documentation (competition.yaml, RULES.txt, generator, scorer
+and checker semantics). No code from the kit's generator, scorer,
+baseline (line-guess 1.0.0) or starter was copied into it; the line
+DP (forward/backward feasibility over block placements), dirty-set
+propagation, one-level probing and placement-branching DFS are
+standard nonogram-solving techniques implemented here from scratch.
+
+Files carried over from the kit starter unchanged:
+- LICENSE (MIT, Copyright (c) 2026 make.fun) — the kit starter's
+  licence, kept byte-identical.
+
+No third-party runtime dependency is used. Node.js built-ins only.
